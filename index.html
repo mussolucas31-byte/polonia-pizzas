@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Polonia Pizzas | Pizza Artesanal con Masa Madre y Horno de Leña – Cerrillos, Salta</title>
+  <meta name="description" content="Polonia Pizzas: pizza artesanal de masa madre con fermentación lenta y cocción en horno de leña. Ingredientes frescos y seleccionados. Cerrillos, Salta." />
+  <meta name="keywords" content="pizza artesanal, masa madre, horno de leña, Cerrillos, Salta, pizzería premium" />
+  <meta property="og:title" content="Polonia Pizzas | Pizza Artesanal con Masa Madre" />
+  <meta property="og:description" content="Más que una comida, una experiencia. Pizza artesanal de masa madre con fermentación lenta." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="index.css" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="navbar-logo">
+        <img src="assets/logo.png" alt="Polonia Pizzas" />
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#experiencia">Nuestra Historia</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#reels">Contenido</a>
+        <a href="https://wa.me/5493874658703?text=Hola%20Polonia!%20Quiero%20hacer%20un%20pedido%20🍕" target="_blank" class="nav-cta">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Pedir ahora
+        </a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="assets/hero_pizza.png" alt="Pizza artesanal saliendo del horno de leña" />
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        Cerrillos, Salta
+      </div>
+      <h1 class="hero-title reveal reveal-delay-1">
+        Pizza artesanal con <span class="highlight">masa madre</span> y horno de leña
+      </h1>
+      <p class="hero-subtitle reveal reveal-delay-2">
+        Fermentación lenta, ingredientes frescos y una experiencia que va más allá de la comida
+      </p>
+      <div class="hero-buttons reveal reveal-delay-3">
+        <a href="https://wa.me/5493874658703?text=Hola%20Polonia!%20Quiero%20hacer%20un%20pedido%20🍕" target="_blank" class="btn-primary" id="hero-cta-whatsapp">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Pedir por WhatsApp
+        </a>
+        <a href="#experiencia" class="btn-secondary" id="hero-cta-menu">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          Nuestra historia
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCIA POLONIA (Nuestra Historia) ========== -->
+  <section class="section experiencia" id="experiencia">
+    <div class="container">
+      <div class="experiencia-grid">
+        <div class="experiencia-images reveal">
+          <div class="experiencia-img-main">
+            <img src="assets/experiencia.jpg" alt="Experiencia Polonia Pizzas" />
+          </div>
+          <div class="experiencia-img-float">
+            <img src="assets/pizza_detalle.jpg" alt="Detalle de pizza artesanal" />
+          </div>
+        </div>
+        <div class="experiencia-text">
+          <span class="section-label reveal">✦ Nuestra Historia</span>
+          <h2 class="reveal reveal-delay-1">Descubrí la <span class="highlight">experiencia Polonia</span></h2>
+          <div class="quote reveal reveal-delay-2">"Más que una comida, una experiencia"</div>
+          <p class="reveal reveal-delay-3">
+            En Polonia creemos que una buena pizza es más que ingredientes: es tiempo, dedicación y amor por el oficio. 
+            Cada noche, nuestro horno de leña cobra vida para crear pizzas artesanales que transforman una simple cena 
+            en un momento inolvidable.
+          </p>
+          <p class="reveal reveal-delay-4">
+            Ubicados en el corazón de Cerrillos, somos un espacio donde la tradición de la masa madre 
+            se encuentra con la calidez de un ambiente pensado para disfrutar. Vení a vivirlo.
+          </p>
+          <div class="experiencia-stats reveal reveal-delay-5">
+            <div class="stat-item">
+              <div class="stat-number">48h</div>
+              <div class="stat-label">Fermentación</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">400°</div>
+              <div class="stat-label">Horno de leña</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">100%</div>
+              <div class="stat-label">Artesanal</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== UBICACIÓN + HORARIO (Unificada) ========== -->
+  <section class="section ubicacion" id="ubicacion">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-label">📍 Ubicación & Horario</span>
+        <h2 class="section-title">Encontranos y vení a disfrutar</h2>
+      </div>
+      <div class="ubicacion-grid">
+        <div class="ubicacion-info reveal reveal-delay-1">
+          <div class="address">
+            <div class="address-icon">📍</div>
+            <div class="address-text">
+              <strong>Hugo Saravia Cánepa 05</strong>
+              Cerrillos, Salta – Argentina
+            </div>
+          </div>
+          <p class="ubicacion-desc">
+            Nos encontramos en Cerrillos, a minutos de Salta capital, en el corazón del Valle de Lerma.
+          </p>
+
+          <!-- Horario integrado -->
+          <div class="horario-inline reveal reveal-delay-2">
+            <div class="horario-inline-icon">🔥</div>
+            <div class="horario-inline-info">
+              <div class="horario-inline-days">Martes a Domingo</div>
+              <div class="horario-inline-time">de 19hs a 00</div>
+            </div>
+          </div>
+
+          <div class="ubicacion-buttons">
+            <a href="https://maps.google.com/?q=Hugo+Saravia+Canepa+05+Cerrillos+Salta" target="_blank" class="btn-secondary" id="ubicacion-maps-btn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Cómo llegar
+            </a>
+            <a href="https://wa.me/5493874658703?text=Hola%20Polonia!%20Quiero%20hacer%20una%20reserva%20🍕" target="_blank" class="btn-primary" id="ubicacion-reserva-btn">
+              Reservar mesa
+            </a>
+          </div>
+        </div>
+        <div class="ubicacion-map reveal reveal-delay-2">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3622.5!2d-65.48!3d-24.9!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjTCsDU0JzAwLjAiUyA2NcKwMjgnNDguMCJX!5e0!3m2!1ses!2sar!4v1" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Ubicación de Polonia Pizzas en Cerrillos, Salta">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== REELS / CÓMO SE VIVE POLONIA ========== -->
+  <section class="section reels-section" id="reels">
+    <div class="container">
+      <div class="reveal" style="text-align:center;">
+        <span class="section-label">📱 Contenido Real</span>
+        <h2 class="section-title">Mirá cómo se vive Polonia</h2>
+        <p class="section-subtitle" style="margin:0 auto 0;">Reviví nuestros mejores momentos y descubrí el ambiente que te espera cada noche.</p>
+      </div>
+      <div class="reels-grid">
+        <!-- Reel 1 -->
+        <div class="reel-card reveal reveal-delay-1" id="reel-1" data-reel-url="https://www.instagram.com/reels/DR3N1kwDeSk/">
+          <img class="reel-thumbnail" src="assets/reel_thumb_1.jpg" alt="Reel Polonia Pizzas" />
+          <button class="reel-play-btn" onclick="openReel('https://www.instagram.com/reels/DR3N1kwDeSk/')" aria-label="Reproducir reel">
+            <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+          </button>
+          <div class="reel-card-overlay">
+            <span class="reel-label">La experiencia Polonia</span>
+            <span class="reel-ig-badge">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              Ver en Instagram
+            </span>
+          </div>
+        </div>
+        <!-- Reel 2 -->
+        <div class="reel-card reveal reveal-delay-2" id="reel-2" data-reel-url="https://www.instagram.com/reels/DSu6VdhEQaW/">
+          <img class="reel-thumbnail" src="assets/reel_thumb_2.jpg" alt="Reel Polonia Pizzas" />
+          <button class="reel-play-btn" onclick="openReel('https://www.instagram.com/reels/DSu6VdhEQaW/')" aria-label="Reproducir reel">
+            <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+          </button>
+          <div class="reel-card-overlay">
+            <span class="reel-label">Nuestro proceso</span>
+            <span class="reel-ig-badge">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              Ver en Instagram
+            </span>
+          </div>
+        </div>
+        <!-- Reel 3 -->
+        <div class="reel-card reveal reveal-delay-3" id="reel-3" data-reel-url="https://www.instagram.com/reels/DSdfPYbkV16/">
+          <img class="reel-thumbnail" src="assets/reel_thumb_3.jpg" alt="Reel Polonia Pizzas" />
+          <button class="reel-play-btn" onclick="openReel('https://www.instagram.com/reels/DSdfPYbkV16/')" aria-label="Reproducir reel">
+            <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+          </button>
+          <div class="reel-card-overlay">
+            <span class="reel-label">El ambiente</span>
+            <span class="reel-ig-badge">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              Ver en Instagram
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA FINAL ========== -->
+  <section class="cta-final" id="cta-final">
+    <div class="container">
+      <h2 class="reveal">Tu próxima <span class="highlight">pizza favorita</span> está a un mensaje</h2>
+      <p class="reveal reveal-delay-2">Masa madre, horno de leña, ingredientes frescos — todo preparado con pasión y listo para vos. <strong>Escribinos y hacé tu pedido ahora.</strong></p>
+      <a href="https://wa.me/5493874658703?text=Hola%20Polonia!%20Quiero%20hacer%20un%20pedido%20🍕" target="_blank" class="btn-cta-whatsapp reveal reveal-delay-3" id="cta-final-whatsapp">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" fill="currentColor"/></svg>
+        Pedir por WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/logo.png" alt="Polonia Pizzas" class="footer-logo" />
+          <p>Pizza artesanal de masa madre con fermentación lenta y cocción en horno de leña. Más que una comida, una experiencia.</p>
+        </div>
+        <div>
+          <h4>Navegación</h4>
+          <div class="footer-links">
+            <a href="#experiencia">Nuestra Historia</a>
+            <a href="#ubicacion">Ubicación</a>
+            <a href="#reels">Contenido</a>
+          </div>
+        </div>
+        <div>
+          <h4>Horarios</h4>
+          <div class="footer-links">
+            <a href="#ubicacion">Martes a Domingo</a>
+            <a href="#ubicacion">de 19hs a 00</a>
+          </div>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <div class="footer-contact-item">
+            <div class="icon">📍</div>
+            <div class="text">Hugo Saravia Cánepa 05<br/>Cerrillos, Salta</div>
+          </div>
+          <div class="footer-contact-item">
+            <div class="icon">📱</div>
+            <div class="text">
+              <a href="https://wa.me/5493874658703" target="_blank" style="color:var(--accent);">WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Polonia Pizzas. Todos los derechos reservados.</p>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/polonia_pizzas/" target="_blank" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="https://wa.me/5493874658703" target="_blank" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== FLOATING WHATSAPP ========== -->
+  <div class="whatsapp-float" id="whatsappFloat">
+    <span class="whatsapp-tooltip">¡Hacé tu pedido!</span>
+    <a href="https://wa.me/5493874658703?text=Hola%20Polonia!%20Quiero%20hacer%20un%20pedido%20🍕" target="_blank" class="whatsapp-float-btn" aria-label="Contactar por WhatsApp">
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
